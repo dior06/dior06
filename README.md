@@ -1,40 +1,39 @@
 <p align="center">
-  <img src="assets/profile-banner.png" alt="Applied Mathematics & Computer Science — Diyor" width="100%" />
+  <img src="assets/profile-banner.png" alt="Диёр Султанов — проекты по прикладной математике и информатике" width="100%" />
 </p>
 
-# Hi, I'm Diyor 👋
+# Привет! Я Диёр 👋
 
-**Applied Mathematics & Computer Science at HSE University, Faculty of Computer Science (2023–2027).**  
-**ПМИ, ФКН ВШЭ · 4 курс.**
+Учусь на **4-м курсе прикладной математики и информатики ФКН НИУ ВШЭ** (2023–2027).
 
-I enjoy **turning mathematical ideas into working software**: developing ML experiments, checking their assumptions, implementing optimization algorithms, and building tools around structured data. My interests span **machine learning, statistical learning, algorithms, and practical ML engineering**.
+Мне интересно, как математические идеи превращаются в работающие программы: от статистических исследований и экспериментов с моделями до алгоритмов оптимизации и небольших прикладных сервисов. Развиваюсь на пересечении **машинного обучения, анализа данных и программной инженерии**.
 
-## Featured projects
+## Избранные проекты
 
-| Project | What it demonstrates | Inspect the work |
+| Проект | Что реализовано и чему посвящён | Код и результаты |
 | :--- | :--- | :--- |
-| [**ETF Strategy & Risk Analysis**](https://github.com/dior06/etf-strategy-risk-analysis) | Walk-forward backtesting of 20 ETFs, turnover-based transaction costs, benchmarks, performance and drawdown metrics | [Notebook](https://github.com/dior06/etf-strategy-risk-analysis/tree/main/notebooks) · [Report](https://github.com/dior06/etf-strategy-risk-analysis/blob/main/docs/project_report.pdf) |
-| [**Wine Quality ML**](https://github.com/dior06/wine-quality-analysis) | Statistical testing, model comparison, ROC-AUC, interpretability; reproducible scikit-learn baseline and tests in the proposed ML upgrade | [Notebook](https://github.com/dior06/wine-quality-analysis/tree/main/notebooks) · [Project](https://github.com/dior06/wine-quality-analysis) |
-| [**Linear Programming Generator**](https://github.com/dior06/linear-programming-problems-generator) | Two-phase simplex implementation, random LP task generation, LaTeX/PDF reports | [Source](https://github.com/dior06/linear-programming-problems-generator/tree/main/src) · [Sample PDF](https://github.com/dior06/linear-programming-problems-generator/blob/main/samples/tasks_solutions.pdf) |
-| [**Ishkashim Dictionary**](https://github.com/dior06/ishkashim-dictionary) | Small web application for a low-resource language, normalization, full-text lookup, JSON/CSV data integrity | [Code](https://github.com/dior06/ishkashim-dictionary/tree/main/src) · [Validation script](https://github.com/dior06/ishkashim-dictionary/blob/main/scripts/validate_data.py) |
-| [**Chess Club Database**](https://github.com/dior06/chess-club-sql) | PostgreSQL relational design (10 tables), triggers, stored functions and analytical SQL | [SQL files](https://github.com/dior06/chess-club-sql/tree/main/sql) |
-| [**Lichess DataLens Dashboard**](https://github.com/dior06/lichess-datalens-dashboard) | Exploratory analytics and hypothesis testing on 20,058 chess games | [Live dashboard](https://datalens.yandex/5cbxqbuayjdap) · [Repo](https://github.com/dior06/lichess-datalens-dashboard) |
+| [**Бэктестинг ETF-стратегий**](https://github.com/dior06/etf-strategy-risk-analysis) | Анализ 20 ETF: momentum и другие сигналы, комиссии и проскальзывание, walk-forward валидация, сравнение с бенчмарками и оценка рисков | [Ноутбук](https://github.com/dior06/etf-strategy-risk-analysis/tree/main/notebooks) · [Отчёт](https://github.com/dior06/etf-strategy-risk-analysis/blob/main/docs/project_report.pdf) |
+| [**ML-анализ качества вина**](https://github.com/dior06/wine-quality-analysis) | EDA, статистические тесты, сравнение классификаторов и интерпретация моделей. Отдельный воспроизводимый baseline на scikit-learn с тестами и GitHub Actions | [Исследование](https://github.com/dior06/wine-quality-analysis/tree/main/notebooks) · [ML-пайплайн](https://github.com/dior06/wine-quality-analysis/blob/main/ML_PIPELINE.md) |
+| [**Генератор задач линейного программирования**](https://github.com/dior06/linear-programming-problems-generator) | Собственная реализация двухфазного симплекс-метода, генерация задач и вывод пошаговых решений в LaTeX/PDF | [Исходный код](https://github.com/dior06/linear-programming-problems-generator/tree/main/src) · [Пример PDF](https://github.com/dior06/linear-programming-problems-generator/blob/main/samples/tasks_solutions.pdf) |
+| [**Ишкашимский словарь**](https://github.com/dior06/ishkashim-dictionary) | Веб-словарь малоресурсного языка: 159 словарных статей, поиск и нормализация написания, проверка согласованности JSON/CSV в CI | [Код приложения](https://github.com/dior06/ishkashim-dictionary/tree/main/src) · [Валидатор](https://github.com/dior06/ishkashim-dictionary/blob/main/scripts/validate_data.py) |
+| [**База данных шахматного клуба**](https://github.com/dior06/chess-club-sql) | Проектирование реляционной модели PostgreSQL из 10 таблиц: ограничения, функции, триггеры, оконные функции и аналитические SQL-запросы | [SQL и схема](https://github.com/dior06/chess-club-sql/tree/main/sql) |
+| [**Аналитика партий Lichess**](https://github.com/dior06/lichess-datalens-dashboard) | BI-дашборд по 20 058 шахматным партиям: дебюты, рейтинги, контроль времени и статистическая проверка преимущества первого хода | [Интерактивный дашборд](https://datalens.yandex/5cbxqbuayjdap) · [Репозиторий](https://github.com/dior06/lichess-datalens-dashboard) |
 
-Other code: [Telegram Calendar Concierge](https://github.com/dior06/telegram-CalendarConciergeBot-TDM) (Telegram / SQLite / Google Calendar prototype) · [Pomodoro CLI](https://github.com/dior06/pomodoro-terminal) (C).
+Другие работы: [Telegram-бот для планирования встреч](https://github.com/dior06/telegram-CalendarConciergeBot-TDM) (Python, SQLite, Google Calendar API; учебный прототип) и [терминальный Pomodoro-таймер](https://github.com/dior06/pomodoro-terminal) (C).
 
-## Technical interests
+## Технологии и интересы
 
-- **ML & statistics:** scikit-learn, supervised learning, classification metrics, probability, hypothesis testing, model interpretation
-- **Experiments:** train/validation/holdout methodology, cross-validation, reproducibility and avoiding data leakage
-- **Software & data:** Python, SQL/PostgreSQL, Git, Jupyter, JavaScript, C
-- **Mathematics:** optimization, linear algebra, statistics, algorithmic problem solving
+- **Машинное обучение:** Python, NumPy, pandas, scikit-learn; классификация, метрики качества, интерпретация результатов.
+- **Статистика и эксперименты:** проверка гипотез, кросс-валидация, train/test split, воспроизводимость, контроль утечек данных.
+- **Математика и алгоритмы:** линейная алгебра, теория вероятностей, исследование операций, численные алгоритмы и оптимизация.
+- **Разработка и работа с данными:** SQL/PostgreSQL, Git, Jupyter, JavaScript, C; автоматизированные проверки и CI.
 
-## What I am improving
+## Над чем работаю
 
-Making existing projects easier to verify: **small command-line experiments, automated tests, CI checks, documented assumptions and failure modes**. I prefer a reproducible result over a decorative activity graph.
+Постепенно перевожу исследовательские проекты из формата одного ноутбука в более проверяемые решения: **выделяю код обучения моделей, добавляю тесты, фиксирую условия экспериментов и документирую ограничения**. Хочу развиваться и в исследовательской стороне ML, и в инженерной реализации моделей.
 
-## Contact
+## Контакты
 
-[Email](mailto:disultonov@edu.hse.ru) · [GitHub](https://github.com/dior06)
+[Почта](mailto:disultonov@edu.hse.ru) · [GitHub](https://github.com/dior06)
 
-<sub>Any historical investment backtest is a research exercise, not a live track record or investment advice. ML scores in the original notebooks and separate experiment pipelines may use different validation protocols.</sub>
+<sub>Финансовые бэктесты представлены как учебно-исследовательские эксперименты, а не подтверждённая доходность или инвестиционные рекомендации. Метрики моделей из разных экспериментов могут быть несопоставимы из-за различий в разбиении данных и методике оценки.</sub>
