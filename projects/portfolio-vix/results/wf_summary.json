@@ -1,0 +1,89 @@
+{
+  "start": "2021-01-05",
+  "end": "2025-12-31",
+  "days": 1254,
+  "fee": 0.001,
+  "source_sha256": "a5f4bc772474e13485c51c99a4de09ddf2da6a0a9681111dd10ba35f9e918fc8",
+  "months": 60,
+  "switches": 15,
+  "defensive": 10,
+  "metrics": {
+    "EqualWeight": {
+      "CAGR": 0.0980203691473358,
+      "Volatility": 0.1008483118670142,
+      "Sharpe": 0.6592649818042733,
+      "Sortino": 0.9630161768950205,
+      "MaxDrawdown": -0.19703763708549815,
+      "FinalWealth": 1.5925206382216948,
+      "TotalTurnover": 2.2001434456166047,
+      "AnnualTurnover": 0.44213408954974825,
+      "RebalanceTrades": 60
+    },
+    "MinVariance": {
+      "CAGR": 0.044203173679614904,
+      "Volatility": 0.07569144617455724,
+      "Sharpe": 0.18465710020599596,
+      "Sortino": 0.26506878014872914,
+      "MaxDrawdown": -0.1859278266352402,
+      "FinalWealth": 1.2401601786101975,
+      "TotalTurnover": 2.521513664027209,
+      "AnnualTurnover": 0.506715664541353,
+      "RebalanceTrades": 60
+    },
+    "Shrinkage": {
+      "CAGR": 0.12368628277281024,
+      "Volatility": 0.10766239320697726,
+      "Sharpe": 0.8391054375760687,
+      "Sortino": 1.2469561719992006,
+      "MaxDrawdown": -0.1863356861390849,
+      "FinalWealth": 1.7865680430314588,
+      "TotalTurnover": 10.442099787464901,
+      "AnnualTurnover": 2.0984123974809847,
+      "RebalanceTrades": 60
+    },
+    "TunedShrink": {
+      "CAGR": 0.12158372731378919,
+      "Volatility": 0.1150169730303179,
+      "Sharpe": 0.7760981191550406,
+      "Sortino": 1.166273335423684,
+      "MaxDrawdown": -0.1963156971444473,
+      "FinalWealth": 1.7699949575744582,
+      "TotalTurnover": 15.84164294914259,
+      "AnnualTurnover": 3.1834880567654964,
+      "RebalanceTrades": 60
+    },
+    "StabilityBlend": {
+      "CAGR": 0.10089448678154622,
+      "Volatility": 0.10363004616301028,
+      "Sharpe": 0.6696483243220335,
+      "Sortino": 0.9751278201185247,
+      "MaxDrawdown": -0.19830188433242202,
+      "FinalWealth": 1.6133720867715058,
+      "TotalTurnover": 12.082798500155093,
+      "AnnualTurnover": 2.4281221866340377,
+      "RebalanceTrades": 35
+    },
+    "TunedBlend": {
+      "CAGR": 0.09337418138260212,
+      "Volatility": 0.10065395242020958,
+      "Sharpe": 0.6182624306614279,
+      "Sortino": 0.8999983425671124,
+      "MaxDrawdown": -0.19908926782570946,
+      "FinalWealth": 1.5592688568959665,
+      "TotalTurnover": 10.36320270167056,
+      "AnnualTurnover": 2.0825574807184855,
+      "RebalanceTrades": 23
+    },
+    "VIXSwitch": {
+      "CAGR": 0.09895892313631705,
+      "Volatility": 0.11031692489416287,
+      "Sharpe": 0.6194784621248909,
+      "Sortino": 0.9141100835189724,
+      "MaxDrawdown": -0.21290874141713345,
+      "FinalWealth": 1.5993059366062172,
+      "TotalTurnover": 23.08424981566763,
+      "AnnualTurnover": 4.6389401543446915,
+      "RebalanceTrades": 60
+    }
+  }
+}
