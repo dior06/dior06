@@ -1,0 +1,125 @@
+{
+  "settings": {
+    "window_trading_days": 755,
+    "fee_per_dollar_traded": 0.001,
+    "rebalance": "monthly",
+    "no_trade_L1_threshold": 0.05,
+    "test_start": "2018-01-02",
+    "test_end": "2025-12-31"
+  },
+  "metrics": {
+    "EqualWeight": {
+      "CAGR": 0.09892220943930696,
+      "Volatility": 0.10373267079566023,
+      "Sharpe": 0.7164637474000805,
+      "Sortino": 1.010597527344947,
+      "MaxDrawdown": -0.19817562715039416,
+      "FinalWealth": 2.1228669164682463,
+      "TotalTurnover": 3.0644925479368808,
+      "AnnualTurnover": 0.38401398412734655,
+      "RebalanceTrades": 96
+    },
+    "MinVariance": {
+      "CAGR": 0.059756148715681245,
+      "Volatility": 0.0699542951979842,
+      "Sharpe": 0.5014395115366991,
+      "Sortino": 0.7109234073633318,
+      "MaxDrawdown": -0.18689502005640524,
+      "FinalWealth": 1.5890861491947104,
+      "TotalTurnover": 3.8375691704342576,
+      "AnnualTurnover": 0.48088882692662005,
+      "RebalanceTrades": 96
+    },
+    "MaxSharpe": {
+      "CAGR": 0.10942945447080366,
+      "Volatility": 0.10552704618071881,
+      "Sharpe": 0.7964784659786233,
+      "Sortino": 1.1445074057747893,
+      "MaxDrawdown": -0.2214357113319747,
+      "FinalWealth": 2.2903544597060996,
+      "TotalTurnover": 13.712815843415935,
+      "AnnualTurnover": 1.7183637953957314,
+      "RebalanceTrades": 96
+    },
+    "Shrinkage": {
+      "CAGR": 0.1068837788421817,
+      "Volatility": 0.09288481706348702,
+      "Sharpe": 0.8666972590970611,
+      "Sortino": 1.2704408835041232,
+      "MaxDrawdown": -0.18212759467444195,
+      "FinalWealth": 2.248749831549055,
+      "TotalTurnover": 12.844282511483753,
+      "AnnualTurnover": 1.6095271968642,
+      "RebalanceTrades": 96
+    },
+    "StabilityBlend": {
+      "CAGR": 0.0972095281543226,
+      "Volatility": 0.10361579879416521,
+      "Sharpe": 0.7021627961477421,
+      "Sortino": 0.9913188692695034,
+      "MaxDrawdown": -0.1984040070026557,
+      "FinalWealth": 2.096607652520412,
+      "TotalTurnover": 16.236011918704264,
+      "AnnualTurnover": 2.0345474905586647,
+      "RebalanceTrades": 53
+    },
+    "SPY": {
+      "CAGR": 0.14235651182252163,
+      "Volatility": 0.19455665036216696,
+      "Sharpe": 0.6510915710017464,
+      "Sortino": 0.9107072337728371,
+      "MaxDrawdown": -0.33717270305391867,
+      "FinalWealth": 2.8924538271221576,
+      "TotalTurnover": 1.0,
+      "AnnualTurnover": 0.1253107906514172,
+      "RebalanceTrades": 1
+    }
+  },
+  "analysis": {
+    "source_sha256": "a5f4bc772474e13485c51c99a4de09ddf2da6a0a9681111dd10ba35f9e918fc8",
+    "missing_irx_dates_forward_filled": [
+      "2016-11-11"
+    ],
+    "n_test_days": 2011,
+    "mean_stability_distance": 0.42225734425943906,
+    "mean_confidence": 0.29790826955124483,
+    "months_with_zero_confidence": 44,
+    "bootstrap": {
+      "Blend_minus_Equal": {
+        "estimate": -0.0015747552039540142,
+        "lower95": -0.01451394775280206,
+        "upper95": 0.01176624060674063,
+        "block_trading_days": 21,
+        "bootstrap_repetitions": 3000
+      },
+      "Blend_minus_MaxSharpe": {
+        "estimate": -0.011271309346544826,
+        "lower95": -0.04156929088319721,
+        "upper95": 0.01727583786636518,
+        "block_trading_days": 21,
+        "bootstrap_repetitions": 3000
+      },
+      "MaxSharpe_minus_Equal": {
+        "estimate": 0.009696554142590812,
+        "lower95": -0.026034102309425867,
+        "upper95": 0.04733334302821779,
+        "block_trading_days": 21,
+        "bootstrap_repetitions": 3000
+      },
+      "Shrinkage_minus_Equal": {
+        "estimate": 0.006141226108384165,
+        "lower95": -0.02917528920255063,
+        "upper95": 0.04432882947104602,
+        "block_trading_days": 21,
+        "bootstrap_repetitions": 3000
+      },
+      "Shrinkage_minus_MaxSharpe": {
+        "estimate": -0.0035553280342066475,
+        "lower95": -0.022769238686193585,
+        "upper95": 0.016878016132472695,
+        "block_trading_days": 21,
+        "bootstrap_repetitions": 3000
+      }
+    }
+  }
+}
